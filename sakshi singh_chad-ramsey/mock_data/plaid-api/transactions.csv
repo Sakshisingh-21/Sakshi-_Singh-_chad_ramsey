@@ -1,0 +1,38 @@
+transaction_id,account_id,amount,iso_currency_code,date,name,merchant_name,category,pending,payment_channel
+txn_0001,acc_chk_001,12.75,USD,2026-09-30,Jubala Coffee,Jubala Coffee,Food and Drink;Coffee Shop,false,in store
+txn_0002,acc_sav_001,620.00,USD,2026-09-22,Transfer to Checking - Asheville deposit,First Citizens,Transfer;Internal,false,other
+txn_0003,acc_chk_001,84.99,USD,2026-09-25,Fleet Feet Raleigh,Fleet Feet,Shops;Sporting Goods,false,in store
+txn_0004,acc_chk_001,84.99,USD,2026-09-26,Fleet Feet Raleigh,Fleet Feet,Shops;Sporting Goods,false,in store
+txn_0005,acc_chk_001,58.20,USD,2026-08-12,Harris Teeter,Harris Teeter,Shops;Groceries,false,in store
+txn_0006,acc_chk_001,39.40,USD,2026-08-20,Shell Oil,Shell,Travel;Gas Stations,false,in store
+txn_0007,acc_chk_001,45.00,USD,2026-09-18,Refund - REI Co-op,REI,Shops;Refund,false,online
+txn_0008,acc_chk_001,61.30,USD,2026-09-26,Trader Joe's,Trader Joe's,Shops;Groceries,false,in store
+txn_0009,acc_chk_001,5.75,USD,2026-09-28,Jubala Coffee,Jubala Coffee,Food and Drink;Coffee Shop,false,in store
+txn_0010,acc_chk_001,6.25,USD,2026-09-15,Jubala Coffee,Jubala Coffee,Food and Drink;Coffee Shop,false,in store
+txn_0011,acc_chk_001,11.99,USD,2026-09-01,Spotify Premium,Spotify,Service;Subscription,false,online
+txn_0012,acc_chk_001,14.95,USD,2026-09-03,Audible,Audible,Service;Subscription,false,online
+txn_0013,acc_chk_001,42.10,USD,2026-09-05,Harris Teeter,Harris Teeter,Shops;Groceries,false,in store
+txn_0014,acc_chk_001,28.75,USD,2026-09-06,DoorDash,DoorDash,Food and Drink;Delivery,false,online
+txn_0015,acc_chk_001,36.40,USD,2026-09-08,Shell Oil,Shell,Travel;Gas Stations,false,in store
+txn_0016,acc_chk_001,18.50,USD,2026-09-09,The Raleigh Times,The Raleigh Times Bar,Food and Drink;Restaurant,false,in store
+txn_0017,acc_chk_001,54.22,USD,2026-09-11,Trader Joe's,Trader Joe's,Shops;Groceries,false,in store
+txn_0018,acc_chk_001,9.99,USD,2026-09-12,iCloud Storage,Apple,Service;Subscription,false,online
+txn_0019,acc_chk_001,80.00,USD,2026-09-13,Silverdale Wellness Copay,Silverdale Wellness,Healthcare;Office,false,in store
+txn_0020,acc_chk_001,22.40,USD,2026-09-14,Jubala Coffee,Jubala Coffee,Food and Drink;Coffee Shop,false,in store
+txn_0021,acc_chk_001,47.30,USD,2026-09-16,Whole Foods,Whole Foods Market,Shops;Groceries,false,in store
+txn_0022,acc_chk_001,33.10,USD,2026-09-17,DoorDash,DoorDash,Food and Drink;Delivery,false,online
+txn_0023,acc_chk_001,12.00,USD,2026-09-19,Counter Culture Coffee,Counter Culture,Shops;Food,false,online
+txn_0024,acc_chk_001,65.00,USD,2026-09-20,Spectrum Internet,Spectrum,Service;Utilities,false,online
+txn_0025,acc_chk_001,110.00,USD,2026-09-21,Progressive Auto,Progressive,Service;Insurance,false,online
+txn_0026,acc_chk_001,24.99,USD,2026-09-23,Framer,Framer,Service;Subscription,false,online
+txn_0027,acc_chk_001,16.80,USD,2026-09-24,Jubala Coffee,Jubala Coffee,Food and Drink;Coffee Shop,false,in store
+txn_0028,acc_chk_001,73.45,USD,2026-09-27,Trader Joe's,Trader Joe's,Shops;Groceries,false,in store
+txn_0029,acc_chk_001,45.50,USD,2026-09-29,Glenwood Grill,Glenwood Grill,Food and Drink;Restaurant,false,in store
+txn_0030,acc_chk_001,31.20,USD,2026-09-04,Shell Oil,Shell,Travel;Gas Stations,false,in store
+txn_0031,acc_chk_001,8.49,USD,2026-09-07,Substack,Substack,Service;Subscription,false,online
+txn_0032,acc_chk_001,52.00,USD,2026-09-10,Quail Ridge Books,Quail Ridge Books,Shops;Bookstore,false,in store
+txn_0033,acc_sav_001,25.10,USD,2026-09-30,Interest Earned,Ashdale Technologies,Transfer;Interest,false,in store
+txn_0034,acc_cc_001,129.00,USD,2026-09-15,Trailhead Outfitters,Trailhead Outfitters,Shops;Sporting Goods,false,online
+txn_0035,acc_cc_001,58.00,USD,2026-09-18,Northwind Lighting,Northwind Lighting,Shops;Home,false,online
+txn_0036,acc_chk_001,19.99,USD,2026-09-02,Adobe Creative Cloud,Adobe,Service;Subscription,false,online
+txn_0037,acc_chk_001,27.60,USD,2026-09-22,Jubala Coffee,Jubala Coffee,Food and Drink;Coffee Shop,false,in store

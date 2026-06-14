@@ -1,0 +1,9 @@
+zpid,address,city,state,zipcode,latitude,longitude,bedrooms,bathrooms,living_area_sqft,lot_size_sqft,year_built,home_type,list_price,zestimate,rent_zestimate,status,days_on_zillow,listing_agent_id
+84120001,500 Glenwood Ave #410,Raleigh,NC,27603,35.7796,-78.6382,1,1,640,0,2016,Apartment,0,0,1395,FOR_RENT,12,agent-001
+84120002,222 Hillsborough St #8,Raleigh,NC,27603,35.7796,-78.6382,1,1,700,0,2014,Apartment,0,0,1650,FOR_RENT,8,agent-002
+84120003,18 W Martin St #305,Raleigh,NC,27603,35.7796,-78.6382,2,2,980,0,2019,Apartment,0,0,1995,FOR_RENT,21,agent-001
+84120004,610 Peace St #112,Raleigh,NC,27603,35.7796,-78.6382,1,1,610,0,2012,Apartment,0,0,1480,FOR_RENT,5,agent-003
+84120005,325 W Jones St #7,Raleigh,NC,27603,35.7796,-78.6382,1,1,720,0,2018,Apartment,0,0,1725,FOR_RENT,30,agent-002
+84120006,77 Glenwood South #901,Raleigh,NC,27603,35.7796,-78.6382,2,2,1100,0,2021,Apartment,0,0,2310,FOR_RENT,3,agent-001
+84120007,140 Park Ave #2,Raleigh,NC,27603,35.7796,-78.6382,1,1,580,0,2008,Apartment,0,0,1290,FOR_RENT,44,agent-003
+84120008,909 Hargett St #14,Raleigh,NC,27603,35.7796,-78.6382,1,1,675,0,2015,Apartment,0,0,1610,FOR_RENT,16,agent-002

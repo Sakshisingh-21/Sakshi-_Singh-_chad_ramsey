@@ -1,0 +1,9 @@
+id,invoice_number,status,recipient_email,amount_value,currency_code,due_date,note
+INV2-PA10-CD20-EF30-GH40,PP-1001,PAID,reader1@example.com,5.00,USD,2026-08-15,Tip jar
+INV2-PA11-CD21-EF31-GH41,PP-1002,PAID,reader2@example.com,5.00,USD,2026-08-20,Tip jar
+INV2-PA12-CD22-EF32-GH42,PP-1003,SENT,client@studio.example,250.00,USD,2026-10-05,Freelance critique session
+INV2-PA13-CD23-EF33-GH43,PP-1004,PAID,dan.peters.a11y@gmail.com,40.00,USD,2026-09-01,Guest post stipend
+INV2-PA14-CD24-EF34-GH44,PP-1005,DRAFT,workshop@example.com,75.00,USD,2026-11-01,Workshop seat (draft)
+INV2-PA15-CD25-EF35-GH45,PP-1006,PAID,reader3@example.com,5.00,USD,2026-09-10,Tip jar
+INV2-PA16-CD26-EF36-GH46,PP-1007,CANCELLED,old@example.com,60.00,USD,2026-07-15,Cancelled
+INV2-PA17-CD27-EF37-GH47,PP-1008,PAID,reader4@example.com,5.00,USD,2026-09-22,Tip jar

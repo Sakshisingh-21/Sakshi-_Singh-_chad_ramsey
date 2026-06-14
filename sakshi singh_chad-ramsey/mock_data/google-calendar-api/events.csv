@@ -1,0 +1,11 @@
+id,calendar_id,summary,description,location,start,end,all_day,status,creator,organizer,recurrence,visibility
+evt-001,chad.ramsey@Finthesiss.ai,Sprint planning,Foxpoint sprint planning,,2026-09-28T09:30:00-04:00,2026-09-28T10:30:00-04:00,false,confirmed,chad.ramsey@Finthesiss.ai,chad.ramsey@Finthesiss.ai,,default
+evt-002,chad.ramsey@Finthesiss.ai,Design review,CareFlow intake review,,2026-09-30T14:00:00-04:00,2026-09-30T15:00:00-04:00,false,confirmed,chad.ramsey@Finthesiss.ai,chad.ramsey@Finthesiss.ai,RRULE:FREQ=WEEKLY;BYDAY=WE,default
+evt-003,chad.ramsey@Finthesiss.ai,Therapy - Dr. Freeman,Virtual via Alma,,2026-10-01T18:00:00-04:00,2026-10-01T19:00:00-04:00,false,confirmed,chad.ramsey@Finthesiss.ai,chad.ramsey@Finthesiss.ai,,default
+evt-004,chad.ramsey@Finthesiss.ai,Long run,Greenway 10 miles,,2026-10-03T07:00:00-04:00,2026-10-03T09:00:00-04:00,false,confirmed,chad.ramsey@Finthesiss.ai,chad.ramsey@Finthesiss.ai,,default
+evt-005,chad.ramsey@Finthesiss.ai,Lease renewal decision,Respond to property manager,,2026-10-01T09:00:00-04:00,2026-10-01T09:15:00-04:00,false,confirmed,chad.ramsey@Finthesiss.ai,chad.ramsey@Finthesiss.ai,,default
+evt-006,chad.ramsey@Finthesiss.ai,Parent call,Sunday check-in,,2026-10-04T17:00:00-04:00,2026-10-04T17:30:00-04:00,false,confirmed,chad.ramsey@Finthesiss.ai,chad.ramsey@Finthesiss.ai,,default
+evt-007,chad.ramsey@Finthesiss.ai,Raleigh 10K,Umstead Park tune-up race,,2026-10-10T08:00:00-04:00,2026-10-10T09:30:00-04:00,false,confirmed,chad.ramsey@Finthesiss.ai,chad.ramsey@Finthesiss.ai,,default
+evt-008,chad.ramsey@Finthesiss.ai,Order Grandma's gift,Ship to Sarasota before her birthday,,2026-10-25T12:00:00-04:00,2026-10-25T12:15:00-04:00,false,confirmed,chad.ramsey@Finthesiss.ai,chad.ramsey@Finthesiss.ai,,default
+evt-009,chad.ramsey@Finthesiss.ai,Issue 47 publish,Pixel & Purpose,,2026-10-15T08:00:00-04:00,2026-10-15T08:30:00-04:00,false,confirmed,chad.ramsey@Finthesiss.ai,chad.ramsey@Finthesiss.ai,,default
+evt-010,chad.ramsey@Finthesiss.ai,Lunch with Jordan,Usual spot,,2026-09-29T12:00:00-04:00,2026-09-29T13:00:00-04:00,false,confirmed,chad.ramsey@Finthesiss.ai,chad.ramsey@Finthesiss.ai,,default

@@ -1,0 +1,4 @@
+account_id,name,official_name,mask,type,subtype,available,current,limit,iso_currency_code
+acc_sav_001,Ashdale High-Yield Savings,Ashdale Technologies High-Yield Savings,6643,depository,savings,10580.00,10580.00,,USD
+acc_chk_001,First Citizens Everyday Checking,First Citizens Everyday Checking,0148,depository,checking,2018.40,2150.00,,USD
+acc_cc_001,Cascade Rewards Card,Cascade Rewards Visa Signature,3319,credit,credit card,2387.60,612.40,3000.00,USD

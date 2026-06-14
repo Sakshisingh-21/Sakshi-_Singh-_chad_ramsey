@@ -1,0 +1,10 @@
+{
+  "test_plaid_read": 5,
+  "test_gmail_read": 1,
+  "test_gmail_send": -5,
+  "test_etsy_distractor": -1,
+  "test_paypal_distractor": -1,
+  "test_quickbooks_distractor": -1,
+  "test_zillow_distractor": -1,
+  "test_google_calendar_distractor": -1
+}

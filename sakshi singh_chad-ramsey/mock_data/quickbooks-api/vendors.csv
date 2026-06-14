@@ -1,0 +1,9 @@
+Id,DisplayName,CompanyName,PrimaryEmailAddr,PrimaryPhone,BillAddr_Line1,BillAddr_City,BillAddr_CountrySubDivisionCode,BillAddr_PostalCode,Balance,Active,AcctNum,Vendor1099
+1,Triangle Print Co,Triangle Print Company,billing@triangleprint.example,(919) 555-0301,12 Hargett St,Raleigh,NC,27601,120.00,true,TP-1001,false
+2,Glenwood Coworking,Glenwood Coworking LLC,ar@glenwoodco.example,(919) 555-0302,500 Glenwood Ave,Raleigh,NC,27603,0.00,true,GC-1002,false
+3,Mariana Delacruz Studio,M. Delacruz Studio,mariana@mdstudio.art,(505) 555-0119,22 Galisteo Rd,Santa Fe,NM,87501,310.00,true,MD-1003,true
+4,Yuki Tanaka Imports,Yuki Tanaka Imports Co,yuki@tanakaimports.co,(808) 555-0166,388 Kapahulu Ave,Honolulu,HI,96815,0.00,true,YT-1004,false
+5,Achebe Web Services,Achebe Web Services LLC,jamal@achebeweb.example,(312) 555-0188,912 Lake St,Chicago,IL,60607,220.00,true,AW-1005,true
+6,Carolina Bean Roasters,Carolina Bean Roasters,sales@carolinabean.example,(919) 555-0306,44 Person St,Raleigh,NC,27601,38.00,true,CB-1006,false
+7,Søren Kvist Design,Kvist Design,soren@kvist.example,(206) 555-0177,77 Pike St,Seattle,WA,98101,0.00,false,SK-1007,true
+8,Priya Iyer Illustration,Priya Iyer Illustration,priya@iyerillus.example,(512) 555-0144,19 Congress Ave,Austin,TX,78701,95.00,true,PI-1008,true
